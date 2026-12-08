@@ -3,7 +3,7 @@ title: "ジオツール (pgRouting) で (古典的)人工知能をやってみ�
 emoji: "😱"
 type: "tech"
 topics: [pgRouting]
-published: false
+published: true
 ---
 
 # はじめに

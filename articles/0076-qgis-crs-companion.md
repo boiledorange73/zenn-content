@@ -3,7 +3,7 @@ title: "QGIS CRS companion (CRSさん) が提供する空間参照系の識別�
 emoji: "💕"
 type: "tech"
 topics: [QGIS]
-published: false
+published: true
 ---
 
 # はじめに
