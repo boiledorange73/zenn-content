@@ -14,18 +14,30 @@ CRS companion (CRSさん) という QGIS プラグインを出しています。
 
 右側のペインに、プロジェクト空間参照系に、その空間参照系を示す画像とごく簡単な説明を記載するものです。
 
-## QGISサイト
+QGISサイトは次の通りです。
 
 https://plugins.qgis.org/plugins/crs_companion/
 
 ここで出ているので、QGIS Desktop から簡単に導入することができます。
 
-## GitHub
-
 ソースは GitHub で公開しています (MIT Licensse)。
 
 https://github.com/boiledorange73/qgis-crs_companion/
 
+# 使い方
+
+インストールしてすぐには、CRS companion のペインは出ていません。
+
+![CRSさん が出ていない状態](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/08-unavailable.png)
+
+
+次のようなアイコンがメニューに出ていると思いますので、そこをクリックすると、ペインがトグルされます。
+
+![CRSさん のアイコン](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/09-enabling.png)
+
+また、メニューアイテムからもトグルできます。
+
+![CRSさん の切り替えメニュアイテム](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/10-enabling2.png)
 
 # どういう画像が表示されるか
 
