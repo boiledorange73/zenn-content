@@ -45,25 +45,25 @@ https://github.com/boiledorange73/qgis-crs_companion/
 
 WGS84 は、アーミーグリーンのジャンパーを着ています。米軍が制定したことに関係します。ややラフなのは、WGS84 の特性なのでしょう。
 
-![CRSさん WGS84 地理座標系](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/04-wgs84-geog.png)
+![CRSさん WGS84 地理座標系](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/04-wgs84-geog-4326.png)
 
 ## JGD2011 地理座標系
 
 JGD2011 は、桜色のジャケットを着て、桜の髪飾りを付けています。また、地理座標系は大学生という設定です。
 
-![CRSさん JGD2011 地理座標系](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/05-jgd2011-geog.png)
+![CRSさん JGD2011 地理座標系](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/05-jgd2011-geog-6668.png)
 
 ## Tokyo1918 平面直角座標系
 
 Tolyo1918 は、大正時代から21世紀のごく初期まで続いた測地系ですので、落ち着いた焦げ茶色にしました。平面直角座標系は中学生という設定です。
 
-![CRSさん Tokyo1918 平面直角座標系 V系](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/06-tokyo-jpr5.png)
+![CRSさん Tokyo1918 平面直角座標系 V系](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/06-tokyo-jpr5-30165.png)
 
 ## JGD2000 UTM
 
 JGD2000 は、期間が短いものの、準拠回転楕円体を GRSS80 にするなどしています。緑のジャケットを着ているのは、少し WGS84 が入っているためです (というか GRS80 から両方とも出てきたと考えるべきかと)。UTMは高校生という設定です。
 
-![CRSさん JGD2000 UTM 53N](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/07-jgd2000-utm53.png)
+![CRSさん JGD2000 UTM 53N](https://github.com/boiledorange73/zenn-content/raw/main/articles-images/0076/07-jgd2000-utm53n-6690.png)
 
 # なぜこんなものを
 
